@@ -1,24 +1,9 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## Environment variables
 
-Things you may want to cover:
+### Required (production)
 
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+- `SECRET_KEY_BASE`: Rails secret used for signing/encryption in production.
+- `TINY_DATABASE_PASSWORD`: database password used by `config/database.yml` production config (not needed if you use `DATABASE_URL`).
+- `DEVISE_MAILER_SENDER`: sender address for Devise emails.
